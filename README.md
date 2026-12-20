@@ -31,7 +31,7 @@ Code for upcoming papers will be listed here when it is released.
 
 ## All public repositories
 
-[Search and operations](#search-and-operations) · [Commerce](#commerce) · [Systems and algorithms](#systems-and-algorithms) · [Mobile and programming exercises](#mobile-and-programming-exercises) · [Portfolio](#portfolio) · [Upstream forks](#upstream-forks)
+[Search and operations](#search-and-operations) · [Commerce](#commerce) · [Systems and algorithms](#systems-and-algorithms) · [Mobile and programming exercises](#mobile-and-programming-exercises) · [Portfolio](#portfolio) · [Archived coursework](#archived-coursework)
 
 ### Search and operations
 
@@ -47,9 +47,7 @@ Code for upcoming papers will be listed here when it is released.
 | --- | --- | --- |
 | [maextro-s800-megatrust](https://github.com/Asser22/maextro-s800-megatrust) | Flutter · Dart | Configure a Maextro S800 and estimate the cost of importing it to Alexandria. |
 | [MohanadForPaper-Plastic](https://github.com/Asser22/MohanadForPaper-Plastic) | HTML · JS | Browse tissues, diapers, paper cups and cleaning products in Arabic and send a WhatsApp order. |
-| [Mohanad-Gomla-](https://github.com/Asser22/Mohanad-Gomla-) | HTML | Compare wholesale prices for household supplies. |
 | [Ragab](https://github.com/Asser22/Ragab) | HTML | Browse a wholesale catalog of A3 and A4 copier paper. |
-| [asser22.github.io](https://github.com/Asser22/asser22.github.io) | HTML | Account-level Pages deployment of the Mohanad catalog. |
 
 ### Systems and algorithms
 
@@ -57,7 +55,6 @@ Code for upcoming papers will be listed here when it is released.
 | --- | --- | --- |
 | [linux-systems-labs](https://github.com/Asser22/linux-systems-labs) | C | Trace parent and child processes, signals, queues and thread pools on Linux. |
 | [Object-Oriented-Software-Development](https://github.com/Asser22/Object-Oriented-Software-Development) | C++ | Follow an account model from class declarations to a runnable driver. |
-| [viewMenu-](https://github.com/Asser22/viewMenu-) | C++ | Navigate a terminal menu for CCTV products, users and orders. |
 | [Leetcode-Solutions](https://github.com/Asser22/Leetcode-Solutions) | Mixed | Look up coding challenge solutions by problem number. |
 
 ### Mobile and programming exercises
@@ -66,11 +63,6 @@ Code for upcoming papers will be listed here when it is released.
 | --- | --- | --- |
 | [20-Android-Mobile-App-Projects](https://github.com/Asser22/20-Android-Mobile-App-Projects) | Kotlin | Explore Android apps, console exercises and Kotlin lessons. |
 | [Python-Projects](https://github.com/Asser22/Python-Projects) | Python | Try seven standalone scripts including games and web utilities. |
-| [Cpp-Projects](https://github.com/Asser22/Cpp-Projects) | C++ | Practice arithmetic, control flow and text I/O. |
-| [Java-projects](https://github.com/Asser22/Java-projects) | Java | Explore collections, numeric input and currency formatting. |
-| [Learning-Java](https://github.com/Asser22/Learning-Java) | Java | Start with loops, arrays and conditional expressions. |
-| [HTML](https://github.com/Asser22/HTML) | HTML | Read small examples of forms, tables, links and lists. |
-| [CSS](https://github.com/Asser22/CSS) | CSS | Compare element, class and ID selectors. |
 
 ### Portfolio
 
@@ -78,12 +70,9 @@ Code for upcoming papers will be listed here when it is released.
 | --- | --- | --- |
 | [Asser-Moustafa](https://github.com/Asser22/Asser-Moustafa) | HTML · JS | Explore my papers, engineering experience, projects and interactive room. |
 | [Asser22](https://github.com/Asser22/Asser22) | Markdown | GitHub profile with selected work. |
+| [asser22.github.io](https://github.com/Asser22/asser22.github.io) | HTML | Forwards the account address to the portfolio. |
 | [project-atlas](https://github.com/Asser22/project-atlas) | Markdown | This directory of public repositories. |
 
-### Upstream forks
+### Archived coursework
 
-| Repository | Stack | Purpose |
-| --- | --- | --- |
-| [facenet-pytorch](https://github.com/Asser22/facenet-pytorch) | Python | Fork of a PyTorch face detection and recognition library. |
-| [qunit](https://github.com/Asser22/qunit) | JavaScript | Fork of the QUnit test framework. |
-| [streamlit-cheat-sheet](https://github.com/Asser22/streamlit-cheat-sheet) | Python | Fork of a quick reference for Streamlit. |
+Early exercises, kept read-only: [Cpp-Projects](https://github.com/Asser22/Cpp-Projects) · [Java-projects](https://github.com/Asser22/Java-projects) · [Learning-Java](https://github.com/Asser22/Learning-Java) · [HTML](https://github.com/Asser22/HTML) · [CSS](https://github.com/Asser22/CSS) · [viewMenu-](https://github.com/Asser22/viewMenu-) · [Mohanad-Gomla-](https://github.com/Asser22/Mohanad-Gomla-)
