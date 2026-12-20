@@ -2,9 +2,20 @@
 
 # Project Atlas
 
-**Asser Moustafa** · Computer science PhD candidate at the University of Colorado Colorado Springs
+**Asser Moustafa** · Computer science PhD student at the University of Colorado Colorado Springs, working on LLM agents, reasoning and reinforcement learning
 
-[Portfolio](https://asser22.github.io/Asser-Moustafa/) · [Publications](https://scholar.google.com/citations?user=xyzSadIAAAAJ) · [Play Four Minutes](https://room-resume2.vercel.app/) · [Explore the 3D office](https://the-spatial-resume.vercel.app/)
+[Portfolio](https://asser22.github.io/Asser-Moustafa/) · [Google Scholar](https://scholar.google.com/citations?user=xyzSadIAAAAJ) · [Play Four Minutes](https://room-resume2.vercel.app/) · [Explore the 3D office](https://the-spatial-resume.vercel.app/)
+
+## Research
+
+| Year | Paper | Venue |
+| --- | --- | --- |
+| 2026 | [ViperQ: Order Flow Pattern Recognition via Auction Market Theory for Reinforcement Learning Trading](https://arxiv.org/abs/2609.13825) (first author) | arXiv preprint |
+| 2026 | [Agentic AI Systems: A Systematic Survey of Multi-Agent Architectures, Cognitive Foundations, Interaction, Explainability, Security, and Performance Evaluation](https://doi.org/10.1016/j.neucom.2026.134049) | Neurocomputing |
+| 2025 | [Multifractal Predictive Modeling of Post-Earnings Announcement Drift](https://doi.org/10.1109/CCWC62904.2025.10903883) | IEEE CCWC 2025 |
+| 2024 | [A Study on Performance Analysis of RNN Architecture Using Unbalanced Network Dataset](https://isiita.org/main/wp-content/uploads/2024/02/ISIITA_2024_Proceeding_Book.pdf#page=14) | ISIITA 2024 |
+
+Code for upcoming papers will be listed here when it is released.
 
 ## Four projects to start with
 
