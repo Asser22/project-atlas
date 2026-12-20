@@ -37,7 +37,7 @@ Code for upcoming papers will be listed here when it is released.
 
 | Repository | Stack | Purpose |
 | --- | --- | --- |
-| [agent-papers-daily](https://github.com/Asser22/agent-papers-daily) | Python | Five new arXiv papers a day on LLM agents, reasoning and AI behavior. |
+| [agent-papers-daily](https://github.com/Asser22/agent-papers-daily) | Python | New arXiv papers on AI psychology every day, each with its question and main finding. |
 | [us-grad-school-finder](https://github.com/Asser22/us-grad-school-finder) | Python | Shortlist US universities for a CS, AI or data science master's or PhD from College Scorecard data. |
 
 ### Search and operations
