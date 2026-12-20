@@ -31,7 +31,13 @@ Code for upcoming papers will be listed here when it is released.
 
 ## All public repositories
 
-[Search and operations](#search-and-operations) · [Commerce](#commerce) · [Systems and algorithms](#systems-and-algorithms) · [Mobile and programming exercises](#mobile-and-programming-exercises) · [Portfolio](#portfolio) · [Archived coursework](#archived-coursework)
+[Open-source tools](#open-source-tools) · [Search and operations](#search-and-operations) · [Commerce](#commerce) · [Systems and algorithms](#systems-and-algorithms) · [Mobile and programming exercises](#mobile-and-programming-exercises) · [Portfolio](#portfolio) · [Archived coursework](#archived-coursework)
+
+### Open-source tools
+
+| Repository | Stack | Purpose |
+| --- | --- | --- |
+| [us-grad-school-finder](https://github.com/Asser22/us-grad-school-finder) | Python | Shortlist US universities for a CS, AI or data science master's or PhD from College Scorecard data. |
 
 ### Search and operations
 
