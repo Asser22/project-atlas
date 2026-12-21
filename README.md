@@ -17,17 +17,21 @@
 
 Code for upcoming papers will be listed here when it is released.
 
-## Four projects to start with
+## Projects to start with
 
-| Search team conversations | Plan creator campaigns |
+| Search team conversations | Read new AI psychology papers |
 | --- | --- |
-| [![Team messages and files](media/search.webp)](https://github.com/Asser22/team-knowledge-assistant) | [![Campaign production desk](media/campaign.webp)](https://github.com/Asser22/influencer-marketing-agency) |
-| Ask what a client agreed to and trace the answer to source messages. [See how retrieval works](https://github.com/Asser22/team-knowledge-assistant/blob/main/docs/02-how-it-works.md) | Turn a spreadsheet into a publishing schedule. [Try the example campaign](https://github.com/Asser22/influencer-marketing-agency#try-a-fictional-campaign) |
+| [![Team messages and files](media/search.webp)](https://github.com/Asser22/team-knowledge-assistant) | [![Daily digest of papers](media/papers.webp)](https://github.com/Asser22/agent-papers-daily) |
+| A bilingual RAG assistant for English and Egyptian Arabic, with cited answers, hybrid search and permission-scoped text-to-SQL for counts. [See how retrieval works](https://github.com/Asser22/team-knowledge-assistant/blob/main/docs/02-how-it-works.md) | New arXiv papers on theory of mind, personality, sycophancy and agent behavior, each with its question and main finding. [Read today's digest](https://github.com/Asser22/agent-papers-daily) |
 
-| Configure a car | Order household supplies |
-| --- | --- |
-| [![Maextro sedan](media/maextro.webp)](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) | [![Household supplies](media/shop.webp)](https://asser22.github.io/MohanadForPaper-Plastic/) |
-| [Open the showroom](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) and compare finishes and estimated import costs. | [Open the Arabic catalog](https://asser22.github.io/MohanadForPaper-Plastic/) and assemble a retail or wholesale order. |
+Also worth a look: [us-grad-school-finder](https://github.com/Asser22/us-grad-school-finder), a tested Python tool for shortlisting graduate programs, and [linux-systems-labs](https://github.com/Asser22/linux-systems-labs), C systems programming on Linux.
+
+### Freelance
+
+| Configure a car | Plan creator campaigns | Order household supplies |
+| --- | --- | --- |
+| [![Maextro sedan](media/maextro.webp)](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) | [![Campaign production desk](media/campaign.webp)](https://github.com/Asser22/influencer-marketing-agency) | [![Household supplies](media/shop.webp)](https://asser22.github.io/MohanadForPaper-Plastic/) |
+| A Flutter showroom with variant comparison and import-cost estimates. | Turn a spreadsheet into a publishing schedule. | An Arabic catalog with retail and wholesale orders sent on WhatsApp. |
 
 ## All public repositories
 
